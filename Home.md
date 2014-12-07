@@ -36,13 +36,6 @@ If you're looking for an older release see the [Torque 3D Archive](wiki/Torque-3
 * [Oculus Rift Head Mounted Display](wiki/Oculus-Rift)
 * [ExtendedMove Class](wiki/ExtendedMove-Class)
 
-### Torque 3D Demos
-These demos were put together by the T3D Steering Committee and may be found on the [Demos Page](Demos)
-* [Aurora Borealis](wiki/Aurora-Borealis-Demo)
-* [Rift Valley](wiki/Rift-Valley-Demo)
-* [Hydra Ryder](wiki/Hydra-Ryder-Demo)
-* [Marble Motion](wiki/Marble-Motion-Demo)
-
 ### Getting Help
 * [Beginner Forum](http://www.garagegames.com/community/forums/73)
 * [Professional Forum](http://www.garagegames.com/community/forums/63)
