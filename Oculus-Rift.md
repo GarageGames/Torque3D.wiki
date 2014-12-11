@@ -5,4 +5,4 @@ The [Oculus Rift](www.oculusvr.com) combines a head mounted display with a senso
 * [Using the Oculus Rift Sensor Input Events](Using-the-Oculus-Rift-Sensor-Input-Events)
 
 You may also want to check out the following related pages:
-* [ExtendedMove Class](ExtendedMove-Class)
+* [ExtendedMove Class](http://wiki.torque3d.org/coder:extendedmove-class)
