@@ -33,8 +33,8 @@ If you're looking for an older release see the [Torque 3D Archive](wiki/Torque-3
 ### New Device Support
 * [Leap Motion Controller](wiki/Leap-Motion)
 * [Razer Hydra Controller](wiki/Razer-Hydra)
-* [Oculus Rift Head Mounted Display](wiki/Oculus-Rift)
-* [ExtendedMove Class](wiki/ExtendedMove-Class)
+* [Oculus Rift Head Mounted Display](http://wiki.torque3d.org/coder:oculus-rift-setup)
+* [ExtendedMove Class](http://wiki.torque3d.org/coder:extendedmove-class)
 
 ### Getting Help
 * [Beginner Forum](http://www.garagegames.com/community/forums/73)
