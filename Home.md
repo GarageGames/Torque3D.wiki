@@ -5,7 +5,7 @@
 ### General Information
 * [Contributing](wiki/Contributing)
 * [Steering Committee Charter](http://torque3d.org/committee/#charter)
-* [Blogs and Steering Committe Meeting Notes](wiki/Blogs-and-Meeting-Notes)
+* [Blogs and Steering Committe Meeting Notes](http://wiki.torque3d.org/committee:start#toc2)
 * [Feature Requests](https://garagegames.uservoice.com) at UserVoice
 
 ### Getting Around
