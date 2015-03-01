@@ -31,7 +31,7 @@ If you're looking for an older release see the [Torque 3D Archive](http://wiki.t
 * [Compiling Torque 3D on Linux](wiki/Compiling-Torque-3D-on-Linux)
 
 ### New Device Support
-* [Leap Motion Controller](wiki/Leap-Motion)
+* [Leap Motion Controller](http://wiki.torque3d.org/coder:leap-motion-setup)
 * [Razer Hydra Controller](wiki/Razer-Hydra)
 * [Oculus Rift Head Mounted Display](http://wiki.torque3d.org/coder:oculus-rift-setup)
 * [ExtendedMove Class](http://wiki.torque3d.org/coder:extendedmove-class)
