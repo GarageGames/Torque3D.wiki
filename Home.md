@@ -3,7 +3,7 @@
 # Welcome to the Torque3D wiki!
 
 ### General Information
-* [Contributing](wiki/Contributing)
+* [Contributing](http://wiki.torque3d.org/main:contributing)
 * [Steering Committee Charter](http://torque3d.org/committee/#charter)
 * [Blogs and Steering Committe Meeting Notes](http://wiki.torque3d.org/committee:start#toc2)
 * [Feature Requests](https://garagegames.uservoice.com) at UserVoice
