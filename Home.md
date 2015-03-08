@@ -2,5 +2,5 @@
 
 # The Torque 3D wiki has moved!
 
-We now have a new home at <http://wiki.torque3d.org>, hosted by Wikidot.
+We now have a new home at [wiki.torque3d.org](http://wiki.torque3d.org), hosted by Wikidot.
 Come join us!
