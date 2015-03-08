@@ -12,7 +12,7 @@
 * Torque 3D [main repository](https://github.com/GarageGames/Torque3D)
 * TorqueScript and offline editor documentation is in the [Torque3D-Documentation](https://github.com/GarageGames/Torque3D-Documentation) GitHub repo.
 * Online editor and TorqueScript documentation is available on the GarageGames web site's [Torque 3D Documentation](http://www.garagegames.com/documentation/torque-3d) section.
-* Project Manager is in the [Torque3D-ProjectManager](https://github.com/GarageGames/Torque3D-ProjectManager) GitHub repo.  Directions on how to use it and download a pre-compiled version: [Wiki Page](wiki/Project-Manager)
+* Project Manager is in the [Torque3D-ProjectManager](https://github.com/GarageGames/Torque3D-ProjectManager) GitHub repo.  Directions on how to use it and download a pre-compiled version: [Wiki Page](http://wiki.torque3d.org/introduction:using-the-project-manager)
 * GarageGames [Store](http://www.garagegames.com/products)
 * GarageGames [Professional Services](http://services.garagegames.com/)
 
@@ -25,8 +25,8 @@ In addition to GitHub we also have a couple of pre-packaged files for you to dow
 If you're looking for an older release see the [Torque 3D Archive](http://wiki.torque3d.org/main:downloads)
 
 ### Working On Your Project
-* [Using the Project Manager](wiki/Project-Manager)
-* [Creating a New Project Based on a Template](wiki/Creating-a-New-Project-Based-on-a-Template)
+* [Using the Project Manager](http://wiki.torque3d.org/introduction:using-the-project-manager)
+* [Creating a New Project Manually](http://wiki.torque3d.org/introduction:creating-a-project-without-the-project-manager)
 * [Compiling Torque 3D on Windows](http://wiki.torque3d.org/coder:compiling-in-windows)
 * [Compiling Torque 3D on Linux](http://wiki.torque3d.org/coder:compiling-in-linux)
 
